@@ -1,0 +1,92 @@
+{
+  "/media/projects/clouck-video-new.mp4": {
+    "width": 1280,
+    "height": 968,
+    "poster": "/media/projects/clouck-video-new-poster.jpg"
+  },
+  "/media/projects/clouck.mp4": {
+    "width": 720,
+    "height": 1280,
+    "poster": "/media/projects/clouck-poster.jpg"
+  },
+  "/media/projects/dots.mp4": {
+    "width": 1280,
+    "height": 990,
+    "poster": "/media/projects/dots-poster.jpg"
+  },
+  "/media/projects/draggable-demo.mp4": {
+    "width": 1280,
+    "height": 728,
+    "poster": "/media/projects/draggable-demo-poster.jpg"
+  },
+  "/media/projects/flow.mp4": {
+    "width": 720,
+    "height": 1280,
+    "poster": "/media/projects/flow-poster.jpg"
+  },
+  "/media/projects/journal.mp4": {
+    "width": 1280,
+    "height": 780,
+    "poster": "/media/projects/journal-poster.jpg"
+  },
+  "/media/projects/olivia-room.mp4": {
+    "width": 1280,
+    "height": 772,
+    "poster": "/media/projects/olivia-room-poster.jpg"
+  },
+  "/media/projects/pancake.mp4": {
+    "width": 1148,
+    "height": 1280,
+    "poster": "/media/projects/pancake-poster.jpg"
+  },
+  "/media/projects/pong-prototype.mp4": {
+    "width": 1280,
+    "height": 720,
+    "poster": "/media/projects/pong-prototype-poster.jpg"
+  },
+  "/media/projects/prototype.mp4": {
+    "width": 1280,
+    "height": 474,
+    "poster": "/media/projects/prototype-poster.jpg"
+  },
+  "/media/projects/rain.mp4": {
+    "width": 1280,
+    "height": 664,
+    "poster": "/media/projects/rain-poster.jpg"
+  },
+  "/media/projects/rice-vid.mp4": {
+    "width": 762,
+    "height": 1280,
+    "poster": "/media/projects/rice-vid-poster.jpg"
+  },
+  "/media/projects/sketchbooth.mp4": {
+    "width": 1280,
+    "height": 716,
+    "poster": "/media/projects/sketchbooth-poster.jpg"
+  },
+  "/media/projects/solopong-vid.mp4": {
+    "width": 1280,
+    "height": 630,
+    "poster": "/media/projects/solopong-vid-poster.jpg"
+  },
+  "/media/projects/sound1.mp4": {
+    "width": 1280,
+    "height": 722,
+    "poster": "/media/projects/sound1-poster.jpg"
+  },
+  "/media/projects/sound2.mp4": {
+    "width": 1280,
+    "height": 732,
+    "poster": "/media/projects/sound2-poster.jpg"
+  },
+  "/media/projects/star-demo.mp4": {
+    "width": 1280,
+    "height": 924,
+    "poster": "/media/projects/star-demo-poster.jpg"
+  },
+  "/media/projects/unlock.mp4": {
+    "width": 1280,
+    "height": 786,
+    "poster": "/media/projects/unlock-poster.jpg"
+  }
+}

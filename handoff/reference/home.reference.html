@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sangyu Chen, home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#FFF6EB}
+a{color:#2A1712}a:hover{color:#A3295C}
+a:focus-visible,button:focus-visible{outline:3px solid #2A1712;outline-offset:4px}
+.pic{transition:transform .3s,border-radius .3s}
+.toy:hover .pic{transform:rotate(-1.2deg) scale(1.015);border-radius:44px}
+.checks{background:conic-gradient(#BFDDEA 0 25%,transparent 0 50%,#BFDDEA 0 75%,transparent 0) 0 0/80px 80px}
+.mint{background:conic-gradient(#C6E5CD 0 25%,transparent 0 50%,#C6E5CD 0 75%,transparent 0) 0 0/80px 80px}
+.card{background-size:100% 112%;background-position:50% 0;transition:background-position .7s ease}.card:hover{background-position:50% 100%}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.pic{transition:none}.toy:hover .pic{transform:none}}
+@media (hover:none){.petal{display:none}}
+</style>
+</helmet>
+<div ref="{{ root }}" style="background: #FFF6EB; color: #2A1712; font-family: Jost, Futura, 'Century Gothic', sans-serif; font-size: 19px; line-height: 1.45; overflow-x: clip; position: relative">
+
+<svg class="petal" ref="{{ petal }}" viewBox="0 0 40 40" aria-hidden="true" style="position: fixed; left: 0; top: 0; width: 30px; height: 30px; z-index: 9; pointer-events: none; opacity: 0"><path d="M20 4A7.5 7.5 0 0 1 28 12A7.5 7.5 0 0 1 32 27A7.500 7.500 0 0 1 20 33A7.500 7.500 0 0 1 8 27A7.500 7.500 0 0 1 12 12A7.500 7.500 0 0 1 20 4Z" fill="#FFADD0" stroke="#2A1712" stroke-width="2.500"></path><circle cx="20" cy="20" r="4.500" fill="#FFF0AE"></circle></svg>
+
+<header style="position: sticky; top: 0; z-index: 5; background: #FFF6EB">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px clamp(20px, 4.4vw, 60px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 24px">
+<a href="#top" style="flex: 1 1 0; white-space: nowrap; font-size: 22px; font-weight: 500; text-decoration: none; padding: 10px 0">sangyu chen</a>
+<nav style="flex: 1 1 0; display: flex; justify-content: flex-end; gap: 20px">
+<a href="Work.dc.html" style="text-decoration: none; padding: 10px 0">(work)</a>
+<a href="Play.dc.html" style="text-decoration: none; padding: 10px 0">(play)</a>
+<a href="#about" style="text-decoration: none; padding: 10px 0">(about)</a>
+</nav>
+</div>
+</header>
+
+<section id="top">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4.4vw, 60px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0 40px">
+<div style="flex: 1 1 520px; min-width: 0; padding: 88px 0 72px; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-size: clamp(44px, 6.300vw, 86px); line-height: 1; font-weight: 500; letter-spacing: -0.03em; text-wrap: balance"><span style="white-space: nowrap">I design it,</span> <br><span style="white-space: nowrap">build it, and</span> watch people play with it.</h1>
+<p style="margin: 0; font-size: 23px; line-height: 1.4; max-width: 27em; text-wrap: pretty">Creative technologist in Brooklyn. I build websites, tools and landing pages at Pacagen, and games and clocks when nobody asks.</p>
+</div>
+<button type="button" onClick="{{ poke }}" aria-label="Ring the wind chime" style="flex: 0 1 400px; margin: 0 auto; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer">
+<span ref="{{ charm }}" style="display: block; position: relative; width: 100%; aspect-ratio: 400 / 640; transform-origin: 50% 0; will-change: transform">
+<img src="../assets/chime/bell-shadow.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<canvas ref="{{ strip }}" width="1200" height="1360" style="position: absolute; left: -25%; top: 0; width: 150%; height: 106.25%; transform-origin: 50% 11%; will-change: transform"></canvas>
+<img src="../assets/chime/bell.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%">
+</span>
+<span style="display: block; padding: 0 0 24px">(ring me)</span>
+</button>
+</div>
+</section>
+<div class="mint" aria-hidden="true" style="height: 80px"></div>
+
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4.4vw, 60px)">
+<section id="work" style="padding: 88px 0 128px; display: flex; flex-direction: column; gap: 44px; scroll-margin-top: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 40px">
+<h2 style="margin: 0; font-size: 52px; line-height: 1; font-weight: 500; letter-spacing: -0.02em">work</h2>
+<div role="group" aria-labelledby="lens" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span id="lens" style="margin-right: 8px">I’d love to be your</span>
+<button type="button" onClick="{{ pickDE }}" aria-pressed="{{ isDE }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bgDE }}; color: {{ fgDE }}">(design engineer)</button>
+<button type="button" onClick="{{ pickGR }}" aria-pressed="{{ isGR }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bgGR }}; color: {{ fgGR }}">(growth person)</button>
+<button type="button" onClick="{{ pickPM }}" aria-pressed="{{ isPM }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bgPM }}; color: {{ fgPM }}">(PM)</button>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 28px">
+
+<article class="card" style="position: relative; background-image: linear-gradient(#FFFBF4 62%, #F1F6F5 78%, #D6EAF1 100%); box-shadow: 0 14px 34px rgba(84,110,124,.13); border-radius: 24px; padding: 28px; display: flex; flex-direction: column">
+<span aria-hidden="true" style="position: absolute; top: -15px; left: calc(50% - 15px); width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span>
+<svg viewBox="0 0 300 200" aria-hidden="true" style="width: 86%; margin: 28px auto"><g fill="none" stroke="#2A1712" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="0 11.5"><path d="M46 20H254Q274 20 274 40V160Q274 180 254 180H46Q26 180 26 160V40Q26 20 46 20Z"></path><path d="M26 56H274"></path><path d="M60 92H150M60 116H130"></path><path d="M60 148H116"></path><path d="M184 92H240V150H184Z"></path></g></svg>
+<div aria-hidden="true" style="position: relative; border-top: 5px dotted #8FC3D8; margin-bottom: 24px"><span style="position: absolute; left: -43px; top: -17px; width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span><span style="position: absolute; right: -43px; top: -17px; width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span></div>
+<h3 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 500; letter-spacing: -0.02em">Pacagen</h3>
+<p style="margin: 4px 0 16px">(websites) (tools) (landing pages)</p>
+<p style="margin: 0 0 24px; font-size: 21px; line-height: 1.4; min-height: 5.600em; text-wrap: pretty">{{ pac }}</p>
+<p style="margin: auto 0 0; font-size: 17px; line-height: 1.6">Role: Web Developer<br>Year: 2026 to now<br>Result: [YOUR NUMBER]</p>
+</article>
+
+<article class="card" style="position: relative; background-image: linear-gradient(#FFFBF4 62%, #FFF1F2 78%, #FFDCE8 100%); box-shadow: 0 14px 34px rgba(84,110,124,.13); border-radius: 24px; padding: 28px; display: flex; flex-direction: column">
+<span aria-hidden="true" style="position: absolute; top: -15px; left: calc(50% - 15px); width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span>
+<svg viewBox="0 0 300 200" aria-hidden="true" style="width: 86%; margin: 28px auto"><g fill="none" stroke="#2A1712" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="0 11.5"><path d="M88 44Q150 34 212 44Q258 48 276 116Q290 172 256 178Q230 180 206 144Q150 136 94 144Q70 180 44 178Q10 172 24 116Q42 48 88 44Z"></path><path d="M92 74V112M73 93H111"></path><circle cx="204" cy="78" r="8"></circle><circle cx="228" cy="102" r="8"></circle></g></svg>
+<div aria-hidden="true" style="position: relative; border-top: 5px dotted #F39DBF; margin-bottom: 24px"><span style="position: absolute; left: -43px; top: -17px; width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span><span style="position: absolute; right: -43px; top: -17px; width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span></div>
+<h3 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 500; letter-spacing: -0.02em">MEandMine</h3>
+<p style="margin: 4px 0 16px">(game design) (prototypes) (playtests)</p>
+<p style="margin: 0 0 24px; font-size: 21px; line-height: 1.4; min-height: 5.600em; text-wrap: pretty">{{ mam }}</p>
+<p style="margin: auto 0 0; font-size: 17px; line-height: 1.6">Role: Product Designer<br>Year: 2025<br>Result: [WHAT PLAYTESTS CHANGED]</p>
+</article>
+
+<article class="card" style="position: relative; background-image: linear-gradient(#FFFBF4 62%, #F2F7EF 78%, #D8EEDC 100%); box-shadow: 0 14px 34px rgba(84,110,124,.13); border-radius: 24px; padding: 28px; display: flex; flex-direction: column">
+<span aria-hidden="true" style="position: absolute; top: -15px; left: calc(50% - 15px); width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span>
+<svg viewBox="0 0 300 200" aria-hidden="true" style="width: 86%; margin: 28px auto"><g fill="none" stroke="#2A1712" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="0 11.5"><path d="M112 8H188Q208 8 208 28V172Q208 192 188 192H112Q92 192 92 172V28Q92 8 112 8Z"></path><path d="M138 28H162"></path><path d="M116 60H184V104H116Z"></path><path d="M116 130H184M116 154H160"></path></g></svg>
+<div aria-hidden="true" style="position: relative; border-top: 5px dotted #92CAA0; margin-bottom: 24px"><span style="position: absolute; left: -43px; top: -17px; width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span><span style="position: absolute; right: -43px; top: -17px; width: 30px; height: 30px; border-radius: 50%; background: #FFF6EB"></span></div>
+<h3 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 500; letter-spacing: -0.02em">zant</h3>
+<p style="margin: 4px 0 16px">(next.js) (tailwind) (responsive UI)</p>
+<p style="margin: 0 0 24px; font-size: 21px; line-height: 1.4; min-height: 5.600em; text-wrap: pretty">{{ zan }}</p>
+<p style="margin: auto 0 0; font-size: 17px; line-height: 1.6">Role: Software Engineer Intern<br>Year: 2024<br>Result: [WHAT SHIPPED]</p>
+</article>
+</div>
+</section>
+
+<section id="play" style="padding-bottom: 128px; display: flex; flex-direction: column; gap: 44px; scroll-margin-top: 100px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 32px">
+<h2 style="margin: 0; font-size: 52px; line-height: 1; font-weight: 500; letter-spacing: -0.02em">play</h2>
+<a href="Play.dc.html" style="padding: 10px 0; text-underline-offset: 5px">see all 11</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 40px 28px">
+<a class="toy" href="https://sangyu-chen.com/rice" style="flex: 1 1 310px; min-width: 0; text-decoration: none; display: flex; flex-direction: column">
+<img class="pic" src="../assets/projects/rice.jpg" alt="White RICE arcade cabinet with a red and black bowl and chopsticks as the controller" style="display: block; width: 100%; aspect-ratio: 0.690; object-fit: cover; border-radius: 24px; margin-bottom: 16px">
+<strong style="font-size: 26px; font-weight: 500; line-height: 1.2">RICE!!</strong>
+<span>(arcade game) (alt.ctrl.GDC 2025)</span>
+<span>Sneak your veggies to the dog.</span>
+</a>
+<a class="toy" href="https://sangyu-chen.com/clouck" style="flex: 1 1 310px; min-width: 0; text-decoration: none; display: flex; flex-direction: column">
+<img class="pic" src="../assets/projects/clouck.jpg" alt="A fluffy white cloud on a stand with strings of rain beads" style="display: block; width: 100%; aspect-ratio: 0.690; object-fit: cover; border-radius: 24px; margin-bottom: 16px">
+<strong style="font-size: 26px; font-weight: 500; line-height: 1.2">Clouck</strong>
+<span>(clock) (exhibited at HSNY)</span>
+<span>A cloud that turns once a minute.</span>
+</a>
+<div style="flex: 1 1 310px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<a class="toy" href="https://sangyu-chen.com/solo-pong" style="text-decoration: none; display: flex; flex-direction: column">
+<img class="pic" src="../assets/projects/solo-pong.jpg" alt="Two wooden paddles, a ball and their circuit boards on a blue table" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px; margin-bottom: 16px">
+<strong style="font-size: 26px; font-weight: 500; line-height: 1.2">Solo Pong</strong>
+<span>(installation) (arduino)</span>
+<span>Table tennis that plays itself.</span>
+</a>
+<a class="toy" href="https://sangyu-chen.com/unlock" style="text-decoration: none; display: flex; flex-direction: column">
+<img class="pic" src="../assets/projects/unlock.jpg" alt="Pixel art bedroom with a brown dog, a desk and a locked purple chest" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px; margin-bottom: 16px">
+<strong style="font-size: 26px; font-weight: 500; line-height: 1.2">Unlock</strong>
+<span>(puzzle game) (pixel art)</span>
+<span>Rookie detective, stubborn locker.</span>
+</a>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 28px">
+<a class="toy" href="https://sangyu-chen.com/readme" style="flex: 1 1 420px; min-width: 0; text-decoration: none; display: flex; flex-direction: column">
+<img class="pic" src="../assets/projects/readme.jpg" alt="A pale blue desktop with hand-drawn icons and an open README window" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px; margin-bottom: 16px">
+<strong style="font-size: 26px; font-weight: 500; line-height: 1.2">README</strong>
+<span>(website) (react) (typescript)</span>
+<span>My memories, filed on a desktop you can click around.</span>
+</a>
+<a class="toy" href="https://sangyu-chen.com/sketch-booth" style="flex: 1 1 420px; min-width: 0; text-decoration: none; display: flex; flex-direction: column">
+<img class="pic" src="../assets/projects/sketch-booth.jpg" alt="Sketch Booth app with a webcam panel and a grid of colorful line-drawn faces" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 24px; margin-bottom: 16px">
+<strong style="font-size: 26px; font-weight: 500; line-height: 1.2">Sketch Booth</strong>
+<span>(web app) (socket.io)</span>
+<span>A chatroom where your face becomes a wiggly drawing.</span>
+</a>
+</div>
+</section>
+
+<section id="about" style="padding-bottom: 112px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 52px; scroll-margin-top: 100px">
+<div style="flex: 0 0 270px; position: relative; box-sizing: border-box; background: #FFFBF4; padding: 14px 14px 44px; box-shadow: 0 12px 28px rgba(96,84,70,.15); transform: rotate(-2.500deg)">
+<span aria-hidden="true" style="position: absolute; z-index: 1; left: calc(50% - 7px); top: -18px; width: 14px; height: 38px; border-radius: 5px; background: #FFADD0; box-shadow: 0 2px 4px rgba(84,70,60,.25)"></span>
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; background: #E1EFF4; display: flex; align-items: center; justify-content: center; text-align: center">Your photo</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-size: 52px; line-height: 1; font-weight: 500; letter-spacing: -0.02em">about</h2>
+<p style="margin: 0; font-size: 24px; line-height: 1.4; text-wrap: pretty">I studied computer science, then went to art school to find out what else a computer could be. I like things that are simple to look at and fun to poke.</p>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; background: #fff; padding: 32px clamp(20px, 3vw, 36px) 36px; transform: rotate(1.200deg)">
+<dl style="margin: 0; display: flex; flex-wrap: wrap; border: 2px solid #2A1712; border-width: 2px 0 0 2px">
+<div style="flex: 1 1 200px; border: 2px solid #2A1712; border-width: 0 2px 2px 0; padding: 6px 12px"><dt style="font-size: 15px">name</dt><dd style="margin: 0; font-family: Gaegu, cursive; font-weight: 700; font-size: 27px; line-height: 1.15">Sangyu Chen</dd></div>
+<div style="flex: 1 1 200px; border: 2px solid #2A1712; border-width: 0 2px 2px 0; padding: 6px 12px"><dt style="font-size: 15px">lives in</dt><dd style="margin: 0; font-family: Gaegu, cursive; font-weight: 700; font-size: 27px; line-height: 1.15">Brooklyn, NY</dd></div>
+<div style="flex: 1 1 100%; border: 2px solid #2A1712; border-width: 0 2px 2px 0; padding: 6px 12px"><dt style="font-size: 15px">studied</dt><dd style="margin: 0; font-family: Gaegu, cursive; font-weight: 700; font-size: 27px; line-height: 1.15">Computer Science at Tufts, ITP at NYU</dd></div>
+<div style="flex: 1 1 100%; border: 2px solid #2A1712; border-width: 0 2px 2px 0; padding: 6px 12px"><dt style="font-size: 15px">worked at</dt><dd style="margin: 0; font-family: Gaegu, cursive; font-weight: 700; font-size: 27px; line-height: 1.15">Pacagen, Smooth Technology, MEandMine, zant</dd></div>
+<div style="flex: 1 1 100%; border: 2px solid #2A1712; border-width: 0 2px 2px 0; padding: 6px 110px 6px 12px"><dt style="font-size: 15px">also</dt><dd style="margin: 0; font-family: Gaegu, cursive; font-weight: 700; font-size: 27px; line-height: 1.15">taught code at NYU’s Coding Lab</dd></div>
+</dl>
+<svg viewBox="0 0 120 120" aria-hidden="true" style="position: absolute; right: 8px; bottom: 4px; width: 118px; transform: rotate(10deg)"><g fill="#FF97C3"><circle cx="60" cy="30" r="25"></circle><circle cx="89" cy="51" r="25"></circle><circle cx="78" cy="85" r="25"></circle><circle cx="42" cy="85" r="25"></circle><circle cx="31" cy="51" r="25"></circle><circle cx="60" cy="60" r="28"></circle></g><circle cx="60" cy="60" r="13" fill="#FFF0AE"></circle></svg>
+</div>
+</section>
+</div>
+
+<div class="checks" aria-hidden="true" style="height: 80px"></div>
+<footer style="background: #BFDDEA; padding: 56px 20px 0; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<a href="mailto:sangyuc2001@gmail.com" style="font-size: clamp(56px, 9vw, 124px); line-height: 1; font-weight: 500; letter-spacing: -0.03em; text-decoration: none; color: #2A1712">(say hi)</a>
+<div style="display: flex; gap: 28px"><a href="https://www.linkedin.com/in/sangyu-chen/" style="padding: 10px 0; color: #2A1712">LinkedIn</a><a href="https://github.com/sysy2001" style="padding: 10px 0; color: #2A1712">GitHub</a></div>
+<svg viewBox="0 0 1360 130" aria-hidden="true" style="display: block; width: calc(100% + 40px); min-width: 900px; margin: 8px 0 40px"><path d="M0 10Q170 170 340 10Q510 170 680 10Q850 170 1020 10Q1190 170 1360 10" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 19"></path></svg>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":4268}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { lens: 'de' };
+    this.el = {};
+    this.refs_ = {};
+    ['root', 'petal', 'charm', 'strip'].forEach((k) => { this.refs_[k] = (n) => { this.el[k] = n; }; });
+    this.form = 0;
+    this.ang2 = 0; this.vel2 = 0; this.gust = 0; this.flip = 1; this.shown = 0; this.tex = [];
+    this.ang = 0; this.vel = 0;
+    this.px = 0; this.py = 0; this.fx = 0; this.fy = 0; this.lastX = null; this.big = 1; this.over = false;
+    this.move = (e) => {
+      if (this.lastX === null) { this.fx = e.clientX; this.fy = e.clientY; }
+      else if (this.el.charm) {
+        const r = this.el.charm.getBoundingClientRect();
+        if (e.clientX > r.left - 30 && e.clientX < r.right + 30 && e.clientY > r.top && e.clientY < r.bottom) {
+          const dx = Math.max(-40, Math.min(40, e.clientX - this.lastX));
+          this.vel += dx * -0.012;
+          this.gust = Math.min(1, this.gust + Math.abs(dx) * 0.012);
+        }
+      }
+      this.lastX = this.px = e.clientX; this.py = e.clientY;
+      this.over = !!(e.target.closest && e.target.closest('a,button'));
+    };
+    this.tick = (t) => {
+      this.raf = null;
+      if (this.mq.matches) { this.rest(); return; }
+      const s = t / 1000;
+      const wind = Math.sin(s * 1.1) * 0.0018 + Math.max(0, Math.sin(s * 0.37)) * Math.sin(s * 2.3) * 0.004;
+      this.vel += -this.ang * 0.0035 + wind;
+      this.vel *= 0.975;
+      this.ang = Math.max(-16, Math.min(16, this.ang + this.vel));
+      if (this.el.charm) this.el.charm.style.transform = 'rotate(' + this.ang.toFixed(2) + 'deg)';
+      this.vel2 += -this.ang2 * 0.006 - this.vel * 0.09 + wind * 3;
+      this.vel2 *= 0.97;
+      this.ang2 = Math.max(-9, Math.min(9, this.ang2 + this.vel2));
+      if (this.el.strip) this.el.strip.style.transform = 'rotate(' + this.ang2.toFixed(2) + 'deg)';
+      this.gust *= 0.988;
+      this.flip = Math.min(1, this.flip + 0.028);
+      if (this.flip >= 0.5) this.shown = this.form;
+      this.paper(s);
+      if (this.el.petal && this.lastX !== null) {
+        this.fx += (this.px + 14 - this.fx) * 0.14; this.fy += (this.py + 16 - this.fy) * 0.14;
+        this.big += ((this.over ? 1.7 : 1) - this.big) * 0.16;
+        this.el.petal.style.opacity = 1;
+        this.el.petal.style.transform = 'translate(' + this.fx.toFixed(1) + 'px,' + this.fy.toFixed(1) + 'px) rotate(' + ((this.fx + this.fy) * 0.6).toFixed(1) + 'deg) scale(' + this.big.toFixed(2) + ')';
+      }
+      this.raf = requestAnimationFrame(this.tick);
+    };
+    this.motion = () => { if (!this.mq.matches && !this.raf) this.raf = requestAnimationFrame(this.tick); };
+  }
+  rest() {
+    if (this.el.strip) this.el.strip.style.transform = 'none';
+    this.shown = this.form; this.flip = 1; this.gust = 0; this.paper(1.4);
+    if (this.el.charm) this.el.charm.style.transform = 'none';
+    if (this.el.petal) this.el.petal.style.opacity = 0;
+  }
+  sheet(k) {
+    // one strip of dyed paper, drawn flat; paper() bends it
+    const W = 96, H = 268, z = 3, c = document.createElement('canvas');
+    c.width = W * z; c.height = H * z;
+    const g = c.getContext('2d'); g.scale(z, z);
+    const [word, dye, end] = [['(websites)', '#8CC8E2', '#8CC8E2'], ['(games)', '#9AD3A8', '#9AD3A8'], ['(odd clocks)', '#FFA6CC', '#FFE88F']][k];
+    g.fillStyle = '#FFFDF7'; g.fillRect(0, 0, W, H);
+    const wash = g.createLinearGradient(0, 0, 0, H);
+    wash.addColorStop(0, dye + '4D'); wash.addColorStop(0.5, dye + '70'); wash.addColorStop(1, end + 'A6');
+    g.fillStyle = wash; g.fillRect(0, 0, W, H);
+    let r = 7 + k * 31; const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647;
+    g.lineWidth = 0.5;
+    for (let i = 0; i < 150; i++) {
+      const x = rnd() * W, y = rnd() * H, a = rnd() * 6.3, l = 5 + rnd() * 15;
+      g.strokeStyle = i % 3 ? 'rgba(255,255,255,.6)' : 'rgba(120,95,75,.16)';
+      g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(a) * l * 0.5 + rnd() * 5, y + Math.sin(a) * l * 0.5, x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke();
+    }
+    g.fillStyle = '#2A1712'; g.beginPath(); g.arc(W / 2, 12, 3.4, 0, 7); g.fill();
+    g.fillStyle = '#2A1712'; g.textBaseline = 'middle';
+    g.save(); g.translate(W / 2, H / 2 + 8); g.rotate(Math.PI / 2); g.textAlign = 'center';
+    g.font = "500 40px Jost, Futura, sans-serif"; g.fillText(word, 0, 8);
+    g.font = "400 16px Jost, Futura, sans-serif"; g.fillText('sangyu chen makes', 0, -28);
+    g.restore();
+    return c;
+  }
+  paper(t) {
+    const cv = this.el.strip; if (!cv) return;
+    const g = cv.getContext('2d'), k = this.shown;
+    const tex = this.tex[k] || (this.tex[k] = this.sheet(k));
+    const W = 96, H = 268, N = 134, h = H / N, top = 338, w = 0.42 + 0.3 * Math.sin(t * 0.41) * Math.sin(t * 0.23) + this.gust * 1.15;
+    const turn = this.flip < 0.5 ? this.flip * Math.PI : (this.flip - 1) * Math.PI;
+    let x = 300, y = top; const rows = [];
+    for (let i = 0; i <= N; i++) {
+      const u = i / N, e = u * (0.35 + 0.65 * u);
+      const lean = w * e * (0.30 * Math.sin(t * 1.5 - u * 2.6) + 0.13 * Math.sin(t * 2.9 - u * 5.2));
+      const roll = turn + 0.16 * Math.sin(t * 0.7) + w * (0.25 + 0.75 * u) * (0.62 * Math.sin(t * 1.15 - u * 2.1) + 0.24 * Math.sin(t * 2.3 - u * 4.4));
+      const bend = w * e * 0.75 * Math.sin(t * 1.9 - u * 4.1 + 1);
+      rows.push([x, y, lean, Math.max(0.05, Math.cos(roll)), roll, bend]);
+      x += Math.sin(lean) * h; y += Math.cos(lean) * h * Math.cos(bend);
+    }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height); g.setTransform(2, 0, 0, 2, 0, 0);
+    // thread and the little clapper inside the glass
+    g.strokeStyle = '#8D6A58'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(300, 75); g.lineTo(300, top + 12); g.stroke();
+    const ball = (cy, r, a, b) => { const q = g.createRadialGradient(300 - r * 0.35, cy - r * 0.4, r * 0.1, 300, cy, r); q.addColorStop(0, '#FFFFFF'); q.addColorStop(0.35, a); q.addColorStop(1, b); g.fillStyle = q; g.beginPath(); g.arc(300, cy, r, 0, 7); g.fill(); };
+    ball(262, 12, '#FFC6DF', '#F283B2'); ball(279, 5.5, '#FFFFFF', '#CFE3EA');
+    // soft shadow on the wall
+    g.save(); g.shadowColor = 'rgba(96,84,70,.30)'; g.shadowBlur = 26; g.shadowOffsetX = 34; g.shadowOffsetY = 30; g.fillStyle = '#FFFDF7';
+    g.beginPath();
+    rows.forEach(([a, b, l, q], i) => { const o = W / 2 * q; g[i ? 'lineTo' : 'moveTo'](a - Math.cos(l) * o, b + Math.sin(l) * o); });
+    rows.slice().reverse().forEach(([a, b, l, q]) => { const o = W / 2 * q; g.lineTo(a + Math.cos(l) * o, b - Math.sin(l) * o); });
+    g.closePath(); g.fill(); g.restore();
+    for (let i = 0; i < N; i++) {
+      const [a, b, l, q, roll, bend] = rows[i];
+      g.save(); g.translate(a, b); g.rotate(-l); g.scale(q, 1);
+      g.drawImage(tex, 0, i * h * 3, W * 3, h * 3, -W / 2, 0, W, h + 0.7);
+      const lit = Math.cos(roll + 0.55) * Math.cos(bend - 0.35) - 0.8;
+      g.fillStyle = lit < 0 ? 'rgba(112,88,72,' + Math.min(0.26, -lit * 0.34).toFixed(3) + ')' : 'rgba(255,255,255,' + Math.min(0.5, lit * 2).toFixed(3) + ')';
+      g.fillRect(-W / 2, 0, W, h);
+      g.restore();
+    }
+    g.strokeStyle = '#8D6A58'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(300, top - 14); g.lineTo(rows[6][0], rows[6][1]); g.stroke();
+  }
+  chime(k) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    try {
+      this.ac = this.ac || new AC();
+      this.ac.resume();
+      const now = this.ac.currentTime, base = [1568, 1760, 2093][k];
+      [[1, 0.05, 1.9], [2.76, 0.018, 0.9], [5.4, 0.006, 0.4]].forEach(([m, g, d]) => {
+        const o = this.ac.createOscillator(), v = this.ac.createGain();
+        o.frequency.value = base * m;
+        v.gain.setValueAtTime(g, now);
+        v.gain.exponentialRampToValueAtTime(0.0001, now + d);
+        o.connect(v); v.connect(this.ac.destination);
+        o.start(now); o.stop(now + d);
+      });
+    } catch (e) { /* no sound here, the chime still swings */ }
+  }
+  componentDidMount() {
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.mq.addEventListener('change', this.motion);
+    window.addEventListener('pointermove', this.move);
+    this.motion();
+    if (this.mq.matches) this.rest();
+    if (document.fonts) Promise.all([document.fonts.load('500 40px Jost'), document.fonts.load('400 16px Jost')]).then(() => { this.tex = []; if (this.mq.matches) this.rest(); }).catch(() => {});
+  }
+  componentWillUnmount() {
+    window.removeEventListener('pointermove', this.move);
+    this.mq.removeEventListener('change', this.motion);
+    cancelAnimationFrame(this.raf);
+    if (this.ac) this.ac.close();
+  }
+  renderVals() {
+    const l = this.state.lens;
+    const copy = {
+      de: {
+        pac: 'I take websites end to end, from the first build to launch day.',
+        mam: 'I built interactive prototypes of a mental health game for K–12 kids, so ideas could be played early.',
+        zan: 'I turned Figma designs into responsive UI for a mental health platform.'
+      },
+      gr: {
+        pac: 'I make landing pages focused on conversion, and manage influencer partnerships.',
+        mam: 'I ran playtests of a mental health game for K–12 kids to see what they really did with it.',
+        zan: 'I built responsive UI for a consumer mental health platform.'
+      },
+      pm: {
+        pac: 'I build internal tools and dashboards, and see website launches through.',
+        mam: 'I worked on a mental health game for K–12 kids across design, prototyping, playtesting and QA.',
+        zan: 'I studied the existing Figma designs, then refactored the code to match.'
+      }
+    }[l];
+    const pick = (k) => () => this.setState({ lens: k });
+    const bg = (k) => (l === k ? '#2A1712' : '#E1EFF4'), fg = (k) => (l === k ? '#FFF6EB' : '#2A1712');
+    return {
+      ...copy, ...this.refs_,
+      isDE: l === 'de', isGR: l === 'gr', isPM: l === 'pm',
+      bgDE: bg('de'), fgDE: fg('de'), bgGR: bg('gr'), fgGR: fg('gr'), bgPM: bg('pm'), fgPM: fg('pm'),
+      pickDE: pick('de'), pickGR: pick('gr'), pickPM: pick('pm'),
+      poke: () => {
+        this.form = (this.form + 1) % 3;
+        this.vel += 0.35; this.vel2 -= 0.7;
+        this.chime(this.form);
+        this.flip = 0; this.gust = 1;
+        if (this.mq.matches) this.rest();
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

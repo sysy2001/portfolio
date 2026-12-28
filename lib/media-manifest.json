@@ -1,0 +1,217 @@
+{
+  "/media/projects/clouck-pic1.jpg": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/clouck-pic2.jpg": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/clouck.jpg": {
+    "width": 1920,
+    "height": 2218,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/controller.jpg": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/dream.png": {
+    "width": 1452,
+    "height": 1040,
+    "widths": [
+      640,
+      1280,
+      1452
+    ]
+  },
+  "/media/projects/flow.jpg": {
+    "width": 1279,
+    "height": 1611,
+    "widths": [
+      640,
+      1279
+    ]
+  },
+  "/media/projects/olivias-room.png": {
+    "width": 1920,
+    "height": 1388,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/pancake.png": {
+    "width": 1298,
+    "height": 1135,
+    "widths": [
+      640,
+      1280,
+      1298
+    ]
+  },
+  "/media/projects/readme.jpg": {
+    "width": 1920,
+    "height": 1147,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/rice-pic1.jpg": {
+    "width": 1920,
+    "height": 3412,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/rice-pic2.jpg": {
+    "width": 1125,
+    "height": 1500,
+    "widths": [
+      640,
+      1125
+    ]
+  },
+  "/media/projects/rice.jpg": {
+    "width": 1280,
+    "height": 1707,
+    "widths": [
+      640,
+      1280
+    ]
+  },
+  "/media/projects/seeing-sound.png": {
+    "width": 1821,
+    "height": 1360,
+    "widths": [
+      640,
+      1280,
+      1821
+    ]
+  },
+  "/media/projects/sketch-booth.png": {
+    "width": 899,
+    "height": 512,
+    "widths": [
+      640,
+      899
+    ]
+  },
+  "/media/projects/sketch2.jpg": {
+    "width": 1274,
+    "height": 803,
+    "widths": [
+      640,
+      1274
+    ]
+  },
+  "/media/projects/solo-pong.png": {
+    "width": 1500,
+    "height": 1125,
+    "widths": [
+      640,
+      1280,
+      1500
+    ]
+  },
+  "/media/projects/star.png": {
+    "width": 1920,
+    "height": 1338,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/unfolding.png": {
+    "width": 1920,
+    "height": 1160,
+    "widths": [
+      640,
+      1280,
+      1920
+    ]
+  },
+  "/media/projects/unlock-end.png": {
+    "width": 1815,
+    "height": 1151,
+    "widths": [
+      640,
+      1280,
+      1815
+    ]
+  },
+  "/media/projects/unlock-search.png": {
+    "width": 1886,
+    "height": 1164,
+    "widths": [
+      640,
+      1280,
+      1886
+    ]
+  },
+  "/media/projects/unlock.png": {
+    "width": 950,
+    "height": 600,
+    "widths": [
+      640,
+      950
+    ]
+  },
+  "/media/work/meandmine.jpg": {
+    "width": 1024,
+    "height": 653,
+    "widths": [
+      640,
+      1024
+    ]
+  },
+  "/media/work/pacagen-products.jpg": {
+    "width": 770,
+    "height": 1024,
+    "widths": [
+      640,
+      770
+    ]
+  },
+  "/media/work/pacagen-reyou.jpg": {
+    "width": 1024,
+    "height": 584,
+    "widths": [
+      640,
+      1024
+    ]
+  },
+  "/media/work/reyou-product.jpg": {
+    "width": 761,
+    "height": 1024,
+    "widths": [
+      640,
+      761
+    ]
+  }
+}

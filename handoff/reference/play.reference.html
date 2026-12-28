@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sangyu Chen, play</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#FFF6EB}
+a{color:#2A1712}a:hover{color:#A3295C}
+a:focus-visible,button:focus-visible{outline:3px solid #2A1712;outline-offset:4px}
+.checks{background:conic-gradient(#BFDDEA 0 25%,transparent 0 50%,#BFDDEA 0 75%,transparent 0) 0 0/80px 80px}
+.hang{transform-origin:50% -14px}
+a:hover .hang,a:focus-visible .hang{animation:sway 1.8s ease-in-out}
+@keyframes sway{0%,100%{rotate:0deg}20%{rotate:3.4deg}45%{rotate:-2.4deg}70%{rotate:1.2deg}}
+.row:hover{background:#FFFBF4}
+@media (prefers-reduced-motion:reduce){a:hover .hang{animation:none}}
+@media (hover:none){.petal{display:none}}
+</style>
+</helmet>
+<div ref="{{ root }}" style="background: #FFF6EB; color: #2A1712; font-family: Jost, Futura, 'Century Gothic', sans-serif; font-size: 19px; line-height: 1.45; overflow-x: clip; position: relative">
+<svg class="petal" ref="{{ petal }}" viewBox="0 0 40 40" aria-hidden="true" style="position: fixed; left: 0; top: 0; width: 30px; height: 30px; z-index: 9; pointer-events: none; opacity: 0"><path d="M20 4A7.5 7.5 0 0 1 28 12A7.5 7.5 0 0 1 32 27A7.500 7.500 0 0 1 20 33A7.500 7.500 0 0 1 8 27A7.500 7.500 0 0 1 12 12A7.500 7.500 0 0 1 20 4Z" fill="#FFADD0" stroke="#2A1712" stroke-width="2.500"></path><circle cx="20" cy="20" r="4.500" fill="#FFF0AE"></circle></svg>
+<header style="position: sticky; top: 0; z-index: 5; background: #FFF6EB">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px clamp(20px, 4.4vw, 60px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 24px">
+<a href="Main.dc.html" style="white-space: nowrap; font-size: 22px; font-weight: 500; text-decoration: none; padding: 10px 0">sangyu chen</a>
+<nav style="display: flex; gap: 20px"><a href="Work.dc.html" style="text-decoration: none; padding: 10px 0; ">(work)</a><a href="Play.dc.html" aria-current="page" style="text-decoration: none; padding: 10px 0; border-bottom: 5px dotted #FF97C3; font-weight: 500">(play)</a><a href="Main.dc.html" style="text-decoration: none; padding: 10px 0">(home)</a></nav>
+</div>
+</header>
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4.4vw, 60px)">
+<section style="padding: 64px 0 40px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 420px; min-width: 0">
+<h1 style="margin: 0; font-size: clamp(56px, 7vw, 96px); line-height: 1; font-weight: 500; letter-spacing: -0.03em">play</h1>
+<p style="margin: 16px 0 0; font-size: 23px; line-height: 1.4; max-width: 26em">Games, sites and objects I made to see what would happen. Hung out to dry, newest first.</p>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px">
+<div role="group" aria-label="Filter projects" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{ f_all }}" aria-pressed="{{ on_all }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bg_all }}; color: {{ fg_all }}">(all 11)</button>
+<button type="button" onClick="{{ f_web }}" aria-pressed="{{ on_web }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bg_web }}; color: {{ fg_web }}">(web 6)</button>
+<button type="button" onClick="{{ f_games }}" aria-pressed="{{ on_games }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bg_games }}; color: {{ fg_games }}">(games 2)</button>
+<button type="button" onClick="{{ f_things }}" aria-pressed="{{ on_things }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; background: {{ bg_things }}; color: {{ fg_things }}">(physical 4)</button>
+</div>
+<div role="group" aria-label="View" style="display: flex; gap: 20px">
+<button type="button" onClick="{{ v_hang }}" aria-pressed="{{ von_hang }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; padding: 6px 4px; background: none; color: inherit; text-decoration: {{ vu_hang }}; text-underline-offset: 6px">on the line</button>
+<button type="button" onClick="{{ v_list }}" aria-pressed="{{ von_list }}" style="font: inherit; min-height: 44px; padding: 6px 16px; border: 0; border-radius: 22px; cursor: pointer; padding: 6px 4px; background: none; color: inherit; text-decoration: {{ vu_list }}; text-underline-offset: 6px">as a list</button>
+</div>
+</div>
+</section>
+<sc-if value="{{ isHang }}" hint-placeholder-val="{{ true }}">
+<section aria-label="Projects" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 48px 0; padding: 12px 0 112px">
+<sc-for list="{{ items }}" as="it" hint-placeholder-count="11">
+<a href="{{ it.href }}" style="position: relative; display: block; padding: 40px 16px 0; text-decoration: none">
+<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 40px"><path d="M0 4Q50 58 100 4" fill="none" stroke="#8D6A58" stroke-width="1.6" vector-effect="non-scaling-stroke"></path></svg>
+<div class="hang" style="position: relative">
+<span style="position: absolute; z-index: 1; left: calc(50% - 7px); top: -20px; width: 14px; height: 38px; border-radius: 5px; background: {{ it.peg }}; box-shadow: 0 2px 4px rgba(84,70,60,.25)"></span>
+<div style="transform: {{ it.tilt }}; background: #FFFBF4; padding: 12px 12px 18px; box-shadow: 0 12px 28px rgba(96,84,70,.15)">
+<img src="{{ it.img }}" alt="{{ it.name }}" style="display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: {{ it.pos }}">
+<strong style="display: block; margin-top: 14px; font-size: 23px; line-height: 1.2; font-weight: 500">{{ it.name }}</strong>
+<span style="display: block; font-size: 16px">{{ it.tags }}</span>
+<span style="display: block; margin-top: 6px; font-size: 17px; line-height: 1.35">{{ it.line }}</span>
+</div>
+</div>
+</a>
+</sc-for>
+</section>
+</sc-if>
+<sc-if value="{{ isList }}" hint-placeholder-val="{{ false }}">
+<section aria-label="Projects" style="padding: 12px 0 112px">
+<sc-for list="{{ items }}" as="it" hint-placeholder-count="11">
+<a class="row" href="{{ it.href }}" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding: 14px 12px; border-top: 4px dotted #BFDDEA; text-decoration: none">
+<img src="{{ it.img }}" alt="" style="width: 64px; height: 64px; object-fit: cover; object-position: {{ it.pos }}; border-radius: 10px">
+<strong style="flex: 1 1 240px; font-size: 25px; line-height: 1.2; font-weight: 500">{{ it.name }}</strong>
+<span style="flex: 2 1 320px">{{ it.line }}</span>
+<span style="flex: 1 1 220px">{{ it.tags }}</span>
+<span>{{ it.year }}</span>
+</a>
+</sc-for>
+</section>
+</sc-if>
+</div>
+<div class="checks" aria-hidden="true" style="height: 80px"></div>
+<footer style="background: #BFDDEA; padding: 56px 20px 0; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
+<a href="mailto:sangyuc2001@gmail.com" style="font-size: clamp(56px, 9vw, 124px); line-height: 1; font-weight: 500; letter-spacing: -0.03em; text-decoration: none; color: #2A1712">(say hi)</a>
+<div style="display: flex; gap: 28px"><a href="https://www.linkedin.com/in/sangyu-chen/" style="padding: 10px 0; color: #2A1712">LinkedIn</a><a href="https://github.com/sysy2001" style="padding: 10px 0; color: #2A1712">GitHub</a></div>
+<svg viewBox="0 0 1360 130" aria-hidden="true" style="display: block; width: calc(100% + 40px); min-width: 900px; margin: 8px 0 40px"><path d="M0 10Q170 170 340 10Q510 170 680 10Q850 170 1020 10Q1190 170 1360 10" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 19"></path></svg>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":2400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { kind: 'all', view: 'hang' };
+    this.el = {};
+    this.root = (n) => { this.el.root = n; };
+    this.petal = (n) => { this.el.petal = n; };
+    this.fx = null; this.big = 1;
+    this.move = (e) => {
+      if (this.fx === null) { this.fx = e.clientX; this.fy = e.clientY; }
+      this.px = e.clientX; this.py = e.clientY;
+      this.over = !!(e.target.closest && e.target.closest('a,button'));
+      if (!this.raf && !this.mq.matches) this.raf = requestAnimationFrame(this.tick);
+    };
+    this.tick = () => {
+      this.raf = null;
+      if (this.mq.matches || !this.el.petal) return;
+      this.fx += (this.px + 14 - this.fx) * 0.14; this.fy += (this.py + 16 - this.fy) * 0.14;
+      this.big += ((this.over ? 1.7 : 1) - this.big) * 0.16;
+      this.el.petal.style.opacity = 1;
+      this.el.petal.style.transform = 'translate(' + this.fx.toFixed(1) + 'px,' + this.fy.toFixed(1) + 'px) rotate(' + ((this.fx + this.fy) * 0.6).toFixed(1) + 'deg) scale(' + this.big.toFixed(2) + ')';
+      if (Math.abs(this.px + 14 - this.fx) + Math.abs(this.py + 16 - this.fy) > 0.3 || Math.abs((this.over ? 1.7 : 1) - this.big) > 0.01) this.raf = requestAnimationFrame(this.tick);
+    };
+  }
+  componentDidMount() {
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    window.addEventListener('pointermove', this.move);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('pointermove', this.move);
+    cancelAnimationFrame(this.raf);
+  }
+  renderVals() {
+    const all = [{"name": "README", "year": "2025", "href": "https://sangyu-chen.com/readme", "img": "../assets/projects/readme.jpg", "tags": "(website) (react)", "line": "My memories, filed on a desktop you can click around.", "kinds": ["web"], "pos": "left", "peg": "#BFDDEA", "tilt": "rotate(-1.4deg)"}, {"name": "Flow", "year": "2025", "href": "https://sangyu-chen.com/flow", "img": "../assets/projects/flow.jpg", "tags": "(LEDs) (weather data)", "line": "A string of lights that moves with wind and sound.", "kinds": ["things"], "pos": "center", "peg": "#FFADD0", "tilt": "rotate(1.1deg)"}, {"name": "Clouck", "year": "2024", "href": "https://sangyu-chen.com/clouck", "img": "../assets/projects/clouck.jpg", "tags": "(clock) (exhibited at HSNY)", "line": "A cloud that turns once a minute.", "kinds": ["things"], "pos": "center 25%", "peg": "#C6E5CD", "tilt": "rotate(-0.7deg)"}, {"name": "RICE!!", "year": "2024", "href": "https://sangyu-chen.com/rice", "img": "../assets/projects/rice.jpg", "tags": "(arcade game) (alt.ctrl.GDC)", "line": "Sneak your veggies to the dog.", "kinds": ["games", "things"], "pos": "center 20%", "peg": "#FFF0AE", "tilt": "rotate(1.5deg)"}, {"name": "Sketch Booth", "year": "2024", "href": "https://sangyu-chen.com/sketch-booth", "img": "../assets/projects/sketch-booth.jpg", "tags": "(web app) (socket.io)", "line": "A chatroom where your face becomes a wiggly drawing.", "kinds": ["web"], "pos": "right", "peg": "#BFDDEA", "tilt": "rotate(-1.1deg)"}, {"name": "Dream as they are DREAMS", "year": "2024", "href": "https://sangyu-chen.com/dream", "img": "../assets/projects/dream.jpg", "tags": "(generative text)", "line": "A dream journal that writes itself.", "kinds": ["web"], "pos": "center", "peg": "#FFADD0", "tilt": "rotate(0.8deg)"}, {"name": "Unlock", "year": "2024", "href": "https://sangyu-chen.com/unlock", "img": "../assets/projects/unlock.jpg", "tags": "(puzzle game) (pixel art)", "line": "Rookie detective, stubborn locker.", "kinds": ["games"], "pos": "30% center", "peg": "#C6E5CD", "tilt": "rotate(1.3deg)"}, {"name": "Make your own Pancake", "year": "2024", "href": "https://sangyu-chen.com/pancake", "img": "../assets/projects/pancake.jpg", "tags": "(web) (hand-drawn)", "line": "Matcha syrup, strawberry, duck on a stick.", "kinds": ["web"], "pos": "center", "peg": "#FFF0AE", "tilt": "rotate(-1.5deg)"}, {"name": "Solo Pong", "year": "2023", "href": "https://sangyu-chen.com/solo-pong", "img": "../assets/projects/solo-pong.jpg", "tags": "(installation) (arduino)", "line": "Table tennis that plays itself.", "kinds": ["things"], "pos": "60% center", "peg": "#BFDDEA", "tilt": "rotate(0.9deg)"}, {"name": "Olivia’s Room", "year": "2023", "href": "https://sangyu-chen.com/olivias-room", "img": "../assets/projects/olivias-room.jpg", "tags": "(three.js) (3D)", "line": "A room where the shadows tell on you.", "kinds": ["web"], "pos": "center", "peg": "#FFADD0", "tilt": "rotate(-1.2deg)"}, {"name": "Seeing Sound", "year": "2023", "href": "https://sangyu-chen.com/seeing-sound", "img": "../assets/projects/seeing-sound.jpg", "tags": "(audio) (javascript)", "line": "Drop in a song, watch it draw.", "kinds": ["web"], "pos": "center", "peg": "#C6E5CD", "tilt": "rotate(1.0deg)"}];
+    const k = this.state.kind, v = this.state.view, out = { root: this.root, petal: this.petal };
+    out.items = all.filter((p) => k === 'all' || p.kinds.includes(k));
+    out.isHang = v === 'hang'; out.isList = v === 'list';
+    ['all', 'web', 'games', 'things'].forEach((n) => {
+      out['on_' + n] = k === n; out['bg_' + n] = k === n ? '#2A1712' : '#E1EFF4'; out['fg_' + n] = k === n ? '#FFF6EB' : '#2A1712';
+      out['f_' + n] = () => this.setState({ kind: n });
+    });
+    ['hang', 'list'].forEach((n) => { out['von_' + n] = v === n; out['vu_' + n] = v === n ? 'underline' : 'none'; out['v_' + n] = () => this.setState({ view: n }); });
+    return out;
+  }
+}
+</script>
+</body>
+</html>
