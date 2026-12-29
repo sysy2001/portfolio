@@ -129,11 +129,7 @@ export function ProjectGallery({ items }: { items: ProjectMediaItem[] }) {
   }, [canScroll, currentIndex, perView]);
 
   function syncIndexFromScroll() {
-    if (drag.current.active) return;
-    if (jumping.current) {
-      jumping.current = false;
-      return;
-    }
+    if (drag.current.active || jumping.current) return;
     const track = trackRef.current;
     const slide = track?.querySelector<HTMLElement>(".project-gallery-slide");
     if (!track || !slide) return;
@@ -222,7 +218,10 @@ export function ProjectGallery({ items }: { items: ProjectMediaItem[] }) {
         className="project-gallery-track"
         tabIndex={canScroll ? 0 : undefined}
         onScroll={syncIndexFromScroll}
-        onScrollEnd={syncIndexFromScroll}
+        onScrollEnd={() => {
+          jumping.current = false;
+          syncIndexFromScroll();
+        }}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}

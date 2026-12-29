@@ -74,17 +74,17 @@ export default async function PlayProjectPage({ params }: PlayProjectPageProps) 
             {project.title}
           </h1>
           <div className="flex flex-col gap-4 border-t-[5px] border-dotted border-glass pt-4">
-            <dl className="m-0 grid grid-cols-[4.5rem_1fr] gap-x-4 gap-y-2">
-              <dt className="text-[16px] leading-[1.45] text-thread">Date</dt>
-              <dd className="m-0 text-[19px] leading-[1.45]">{project.date}</dd>
+            <dl className="m-0 grid grid-cols-[4.5rem_1fr] items-baseline gap-x-4 gap-y-2">
+              <dt className="text-[16px] leading-none text-thread">Date</dt>
+              <dd className="m-0 text-[19px] leading-none">{project.date}</dd>
               {project.role ? (
                 <>
-                  <dt className="text-[16px] leading-[1.45] text-thread">Role</dt>
+                  <dt className="text-[16px] leading-none text-thread">Role</dt>
                   <dd className="m-0 text-[19px] leading-[1.45]">{project.role}</dd>
                 </>
               ) : null}
-              <dt className="text-[16px] leading-[1.45] text-thread">With</dt>
-              <dd className="m-0 text-[19px] leading-[1.45]">{withLine}</dd>
+              <dt className="text-[16px] leading-none text-thread">With</dt>
+              <dd className="m-0 text-[19px] leading-none">{withLine}</dd>
             </dl>
             {project.honours?.map((honour) => (
               <p key={honour} className="m-0 text-[17px] leading-[1.4]">

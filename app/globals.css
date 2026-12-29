@@ -397,8 +397,7 @@ a:focus-visible .hang {
 
 @media (hover: none) {
   .toy-more {
-    position: static;
-    transform: none;
+    display: none;
   }
 }
 
