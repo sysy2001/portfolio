@@ -114,15 +114,9 @@ export function PlayBoard() {
   return (
     <>
       <section className="flex flex-col gap-y-5 pt-6 pb-6 md:gap-y-7 md:pt-16 md:pb-10">
-        <div className="min-w-0">
-          <h1 className="sr-only md:not-sr-only md:m-0 md:text-[clamp(48px,6vw,80px)] md:leading-none md:font-medium md:tracking-[-0.03em]">
-            playground
-          </h1>
-          <p className="mt-0 mb-0 max-w-[26em] text-[23px] leading-[1.4] md:mt-4">
-            Games, sites and objects I made to see what would happen. Hung out to
-            dry, newest first.
-          </p>
-        </div>
+        <h1 className="sr-only md:not-sr-only md:m-0 md:text-[clamp(48px,6vw,80px)] md:leading-none md:font-medium md:tracking-[-0.03em]">
+          playground
+        </h1>
         <div className="flex w-full flex-col items-start gap-2">
           <div
             role="group"
