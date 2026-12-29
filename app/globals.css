@@ -237,6 +237,11 @@ button:focus-visible {
   text-align: left;
 }
 
+.project-gallery .site-picture {
+  width: fit-content;
+  max-width: 100%;
+}
+
 .project-gallery img,
 .project-gallery video {
   width: auto;
@@ -245,6 +250,10 @@ button:focus-visible {
   height: auto;
   -webkit-user-drag: none;
   user-select: none;
+}
+
+.project-gallery video {
+  display: block;
 }
 
 .project-gallery-arrow {
@@ -277,6 +286,10 @@ button:focus-visible {
 
   .project-gallery figcaption {
     text-align: center;
+  }
+
+  .project-gallery video {
+    margin-inline: auto;
   }
 }
 
