@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/303g27e-ur461.js"
+3:I[9616,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+f:"/_next/static/chunks/3_a4yd9yd7ndm.js"
+10:I[58888,["$2","$f"],"LegacyRedirect"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+:HL["/_next/static/chunks/2-23-773tge26.css","style"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L10",null,{"to":"/playground/olivias-room/","label":"Olivia’s Room"}],[["$","script","script-0",{"src":"/_next/static/chunks/3_a4yd9yd7ndm.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"olivias-room","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"play","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2-23-773tge26.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/303g27e-ur461.js","async":true}]],["$","html",null,{"lang":"en","className":"pglV3W_variable d5ukOG_variable","children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"className":"skip-link","href":"#content","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"content","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"mx-auto flex w-full max-w-content flex-col gap-6 px-[clamp(20px,4.4vw,60px)] py-16","children":[["$","h1",null,{"className":"m-0 text-[clamp(48px,6vw,80px)] leading-none font-medium tracking-[-0.03em]","children":"Nothing hanging here."}],["$","p",null,{"className":"m-0 flex flex-wrap gap-5","children":[["$","$L6",null,{"href":"/","className":"inline-flex min-h-11 items-center","children":"Home"}],["$","$L6",null,{"href":"/playground/","className":"inline-flex min-h-11 items-center","children":"Playground"}]]}]]}],[]]}]}],["$","div",null,{"aria-hidden":"true","className":"check-strip check-strip-glass"}],["$","footer",null,{"className":"flex flex-col items-center gap-5 overflow-x-clip bg-glass px-5 pt-14 text-center","children":[["$","p",null,{"className":"m-0 text-[clamp(56px,9vw,124px)] leading-none font-medium tracking-[-0.03em] text-ink","children":"(say hi)"}],["$","div",null,{"className":"flex gap-7","children":[["$","a",null,{"href":"mailto:sangyuc2001@gmail.com","className":"inline-flex min-h-11 items-center py-2.5 text-ink","children":"Email"}],["$","a",null,{"href":"https://www.linkedin.com/in/sangyu-chen/","className":"inline-flex min-h-11 items-center py-2.5 text-ink","children":"LinkedIn"}],["$","a",null,{"href":"https://github.com/sysy2001","className":"inline-flex min-h-11 items-center py-2.5 text-ink","children":"GitHub"}]]}],["$","svg",null,{"viewBox":"0 0 1360 130","aria-hidden":"true","className":"mt-2 mb-10 block h-auto w-[calc(100%+40px)] max-w-none","children":["$","path",null,{"d":"M0 10Q170 170 340 10Q510 170 680 10Q850 170 1020 10Q1190 170 1360 10","fill":"none","stroke":"#FFFFFF","strokeWidth":"13","strokeLinecap":"round","strokeDasharray":"0 19"}]}]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Olivia’s Room · Sangyu Chen"}],["$","meta","1",{"name":"description","content":"A product-minded engineer and designer based in New York. With a background in computer science and interactive media, I bring together engineering, design, and marketing to build thoughtful products and experiences."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","link","3",{"rel":"canonical","href":"https://sangyu-chen.com/playground/olivias-room/"}],["$","meta","4",{"property":"og:title","content":"Sangyu Chen"}],["$","meta","5",{"property":"og:description","content":"A product-minded engineer and designer based in New York. With a background in computer science and interactive media, I bring together engineering, design, and marketing to build thoughtful products and experiences."}],["$","meta","6",{"property":"og:url","content":"https://sangyu-chen.com/"}],["$","meta","7",{"property":"og:site_name","content":"Sangyu Chen"}],["$","meta","8",{"property":"og:image","content":"https://sangyu-chen.com/og/home.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Sangyu Chen"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Sangyu Chen"}],["$","meta","15",{"name":"twitter:description","content":"A product-minded engineer and designer based in New York. With a background in computer science and interactive media, I bring together engineering, design, and marketing to build thoughtful products and experiences."}],"$L19","$L1a","$L1b"]}]}],null]}],"$L1c"]}],"p":"$@1d","v":null,"s":"$8"}},"u":"$@1e","b":"lvPNxQyhrIMHKzhwj6SHh"}
+1f:I[27201,["$2"],"IconMark"]
+13:null
+19:["$","meta","16",{"name":"twitter:image","content":"https://sangyu-chen.com/og/home.png"}]
+1a:["$","link","17",{"rel":"icon","href":"/icon.svg?icon.1mgst4qk71t-5.svg","sizes":"any","type":"image/svg+xml"}]
+1b:["$","$L1f","18",{}]
+1c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+8:300
+1e:true
+8:C
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+14:"$undefined"
