@@ -27,7 +27,7 @@ export function SitePicture({
   const webp = mediaSrcSet(src, "webp");
 
   return (
-    <picture className="contents">
+    <picture className="site-picture">
       {avif ? <source type="image/avif" srcSet={avif} sizes={sizes} /> : null}
       {webp ? <source type="image/webp" srcSet={webp} sizes={sizes} /> : null}
       <img
