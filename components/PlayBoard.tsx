@@ -127,7 +127,7 @@ export function PlayBoard() {
           <div
             role="group"
             aria-label="Filter projects"
-            className="flex w-[calc(100%+2*clamp(20px,4.4vw,60px))] max-w-none -mx-[clamp(20px,4.4vw,60px)] flex-nowrap gap-1 overflow-x-auto px-[clamp(20px,4.4vw,60px)] [scrollbar-width:none] md:mx-0 md:w-full md:gap-2 md:px-0 [&::-webkit-scrollbar]:hidden"
+            className="flex w-[calc(100%+2*clamp(20px,4.4vw,60px))] max-w-none -mx-[clamp(20px,4.4vw,60px)] flex-nowrap gap-1 overflow-x-auto px-[clamp(20px,4.4vw,60px)] [scrollbar-width:none] md:mx-0 md:w-full md:gap-3 md:px-0 [&::-webkit-scrollbar]:hidden"
           >
             {(Object.keys(KIND_LABELS) as KindFilter[]).map((value) => {
               const pressed = kind === value;
@@ -137,7 +137,7 @@ export function PlayBoard() {
                   type="button"
                   aria-pressed={pressed}
                   onClick={() => setKind(value)}
-                  className={`min-h-11 shrink-0 cursor-pointer rounded-[12px] border-0 px-2 py-1 font-[inherit] text-[17px] hover:text-link-hover focus-visible:text-link-hover md:px-6 ${
+                  className={`min-h-11 shrink-0 cursor-pointer rounded-full border-0 px-2 py-1 font-[inherit] text-[17px] hover:text-link-hover focus-visible:text-link-hover md:px-4 ${
                     pressed
                       ? "bg-ink text-cream hover:text-cream focus-visible:text-cream"
                       : "bg-glass-soft text-ink"
